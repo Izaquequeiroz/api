@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulado Mecânico de Aeronaves - Módulo Básico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Simulado – Mecânico de Aeronaves (Módulo Básico)</h1>
+    <p>Treine para a prova da ANAC usando questões por matéria.</p>
+  </header>
+
+  <nav class="menu">
+    <a href="#basico">Básico / Misturado</a>
+    <a href="#combustiveis">Combustíveis</a>
+    <a href="#ferramentas">Ferramentas</a>
+    <a href="#materiais">Materiais de Aviação</a>
+    <a href="#ingles">Inglês Técnico</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===================== BÁSICO / MISTURADO ===================== -->
+    <section id="basico" class="topic">
+      <h2>Básico / Misturado</h2>
+
+      <!-- Questão 1 -->
+      <article class="question-card">
+        <h3>Questão 1</h3>
+        <p class="enunciado">
+          Um circuito em série possui três resistores: 10 Ω, 30 Ω e 60 Ω. A corrente que circula é de 2 A.
+          Qual a tensão total aproximada no circuito?
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q1" value="a"> a) 50 V</label></li>
+          <li><label><input type="radio" name="q1" value="b"> b) 80 V</label></li>
+          <li><label><input type="radio" name="q1" value="c"> c) 200 V</label></li>
+          <li><label><input type="radio" name="q1" value="d"> d) 220 V</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>C</strong>.</p>
+          <p class="explicacao">
+            Resistências em série somam: 10 + 30 + 60 = 100 Ω. Pela Lei de Ohm, V = R × I = 100 × 2 = 200 V.
+          </p>
+        </details>
+      </article>
+
+      <!-- Questão 2 -->
+      <article class="question-card">
+        <h3>Questão 2</h3>
+        <p class="enunciado">
+          Dois resistores de 100 Ω e 20 Ω são ligados em paralelo em uma bateria de 6 V.
+          Em comparação com o de 100 Ω, a corrente que passa pelo resistor de 20 Ω é:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q2" value="a"> a) Igual</label></li>
+          <li><label><input type="radio" name="q2" value="b"> b) 2 vezes maior</label></li>
+          <li><label><input type="radio" name="q2" value="c"> c) 3 vezes maior</label></li>
+          <li><label><input type="radio" name="q2" value="d"> d) 5 vezes maior</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>D</strong>.</p>
+          <p class="explicacao">
+            Em paralelo, V é o mesmo para os dois. I = V / R.<br>
+            I<sub>20</sub> = 6/20 ; I<sub>100</sub> = 6/100. <br>
+            I<sub>20</sub> / I<sub>100</sub> = (6/20) / (6/100) = 100/20 = 5.
+          </p>
+        </details>
+      </article>
+
+      <!-- ADICIONE AQUI MAIS QUESTÕES BÁSICAS / MISTURADAS (q10, q11, etc) -->
+    </section>
+
+    <!-- ===================== COMBUSTÍVEIS ===================== -->
+    <section id="combustiveis" class="topic">
+      <h2>Combustíveis e Sistemas de Combustível</h2>
+
+      <article class="question-card">
+        <h3>Questão 3</h3>
+        <p class="enunciado">
+          A gasolina de aviação (AVGAS) é formada, principalmente, por:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q3" value="a"> a) Oxigênio e nitrogênio</label></li>
+          <li><label><input type="radio" name="q3" value="b"> b) Hidrogênio e carbono (hidrocarbonetos)</label></li>
+          <li><label><input type="radio" name="q3" value="c"> c) Nitrogênio e enxofre</label></li>
+          <li><label><input type="radio" name="q3" value="d"> d) Oxigênio e carbono</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>B</strong>.</p>
+          <p class="explicacao">
+            Gasolina de aviação é composta de hidrocarbonetos, isto é, combinações de átomos de hidrogênio e carbono.
+          </p>
+        </details>
+      </article>
+
+      <article class="question-card">
+        <h3>Questão 4</h3>
+        <p class="enunciado">
+          A substância adicionada à gasolina para melhorar sua capacidade antidetonante (performance no motor) é:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q4" value="a"> a) Etanol</label></li>
+          <li><label><input type="radio" name="q4" value="b"> b) Água destilada</label></li>
+          <li><label><input type="radio" name="q4" value="c"> c) Chumbo tetraetila (TEL)</label></li>
+          <li><label><input type="radio" name="q4" value="d"> d) Gás carbônico</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>C</strong>.</p>
+          <p class="explicacao">
+            O chumbo tetraetila é usado como aditivo antidetonante em combustíveis de aviação a pistão.
+          </p>
+        </details>
+      </article>
+
+      <!-- OUTRAS QUESTÕES DE COMBUSTÍVEIS (q10, q11...) -->
+    </section>
+
+    <!-- ===================== FERRAMENTAS ===================== -->
+    <section id="ferramentas" class="topic">
+      <h2>Ferramentas Manuais e de Medição</h2>
+
+      <article class="question-card">
+        <h3>Questão 5</h3>
+        <p class="enunciado">
+          A ferramenta usada para abrir roscas externas (como em barras ou tubos) é chamada de:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q5" value="a"> a) Macho (para rosca interna)</label></li>
+          <li><label><input type="radio" name="q5" value="b"> b) Cossinete</label></li>
+          <li><label><input type="radio" name="q5" value="c"> c) Punção</label></li>
+          <li><label><input type="radio" name="q5" value="d"> d) Lima redonda</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>B</strong>.</p>
+          <p class="explicacao">
+            Cossinete é a ferramenta própria para confeccionar roscas externas em eixos, tubos, etc.
+          </p>
+        </details>
+      </article>
+
+      <article class="question-card">
+        <h3>Questão 6</h3>
+        <p class="enunciado">
+          A ferramenta de precisão usada para medir o torque (força de aperto) aplicado em porcas e parafusos é:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q6" value="a"> a) Manômetro</label></li>
+          <li><label><input type="radio" name="q6" value="b"> b) Torquímetro</label></li>
+          <li><label><input type="radio" name="q6" value="c"> c) Paquímetro</label></li>
+          <li><label><input type="radio" name="q6" value="d"> d) Multímetro</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>B</strong>.</p>
+          <p class="explicacao">
+            O torquímetro mede o momento de torque aplicado, garantindo o aperto dentro do especificado.
+          </p>
+        </details>
+      </article>
+
+      <!-- OUTRAS QUESTÕES DE FERRAMENTAS -->
+    </section>
+
+    <!-- ===================== MATERIAIS ===================== -->
+    <section id="materiais" class="topic">
+      <h2>Materiais de Aviação e Processos</h2>
+
+      <article class="question-card">
+        <h3>Questão 7</h3>
+        <p class="enunciado">
+          Parafusos do tipo “bolt” (parafusos de aviação) são usados, principalmente, em locais onde:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q7" value="a"> a) Não é necessária firmeza estrutural</label></li>
+          <li><label><input type="radio" name="q7" value="b"> b) Há necessidade de alta firmeza e uso com porca</label></li>
+          <li><label><input type="radio" name="q7" value="c"> c) A peça é de madeira</label></li>
+          <li><label><input type="radio" name="q7" value="d"> d) A fixação é apenas provisória</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>B</strong>.</p>
+          <p class="explicacao">
+            “Bolts” são parafusos de alta resistência, geralmente usados com porcas, em pontos que exigem grande firmeza.
+          </p>
+        </details>
+      </article>
+
+      <!-- MAIS QUESTÕES DE MATERIAIS -->
+    </section>
+
+    <!-- ===================== INGLÊS ===================== -->
+    <section id="ingles" class="topic">
+      <h2>Inglês Básico / Técnico</h2>
+
+      <article class="question-card">
+        <h3>Questão 8</h3>
+        <p class="enunciado">
+          A expressão <em>“Cabin pressure control panel”</em> significa:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q8" value="a"> a) Painel da cabine de comando</label></li>
+          <li><label><input type="radio" name="q8" value="b"> b) Painel de controle da pressão da cabine</label></li>
+          <li><label><input type="radio" name="q8" value="c"> c) Pressão do painel da cabine</label></li>
+          <li><label><input type="radio" name="q8" value="d"> d) Parte estrutural da cabine</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>B</strong>.</p>
+          <p class="explicacao">
+            Em “Noun Cluster”, a última palavra é o núcleo (“panel”) e o restante especifica: painel de controle da pressão da cabine.
+          </p>
+        </details>
+      </article>
+
+      <article class="question-card">
+        <h3>Questão 9</h3>
+        <p class="enunciado">
+          Na frase <em>“The aircraft can carry 172 passengers”</em>, o verbo modal “can” indica:
+        </p>
+        <ul class="options">
+          <li><label><input type="radio" name="q9" value="a"> a) Obrigação</label></li>
+          <li><label><input type="radio" name="q9" value="b"> b) Limitação</label></li>
+          <li><label><input type="radio" name="q9" value="c"> c) Possibilidade / capacidade</label></li>
+          <li><label><input type="radio" name="q9" value="d"> d) Conselho</label></li>
+        </ul>
+        <details class="gabarito">
+          <summary>Ver gabarito</summary>
+          <p><strong>Resposta correta:</strong> letra <strong>C</strong>.</p>
+          <p class="explicacao">
+            “Can” aqui expressa capacidade: a aeronave é capaz de transportar 172 passageiros.
+          </p>
+        </details>
+      </article>
+
+      <!-- MAIS QUESTÕES DE INGLÊS -->
+    </section>
+
+    <!-- ===================== BOTÕES E RESULTADO ===================== -->
+    <section class="topic">
+      <h2>Resultado do Simulado</h2>
+      <button id="btnCorrigir">Corrigir simulado</button>
+      <button id="btnLimpar" style="margin-left: 0.5rem;">Limpar respostas</button>
+      <p id="resultado" style="margin-top: 0.75rem;"></p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Simulado para estudo de Mecânico de Manutenção Aeronáutica – Módulo Básico (ANAC).</p>
+  </footer>
+
+  <!-- ============ JAVASCRIPT ============ -->
+  <script>
+    // Gabarito: coloque aqui a letra correta de cada questão
+    // A chave deve ser exatamente igual ao atributo "name" dos inputs (q1, q2, q3...)
+    const gabarito = {
+      q1: "c",
+      q2: "d",
+      q3: "b",
+      q4: "c",
+      q5: "b",
+      q6: "b",
+      q7: "b",
+      q8: "b",
+      q9: "c"
+      // exemplo: q10: "a", q11: "d", etc.
+    };
+
+    function corrigirSimulado() {
+      let totalQuestoes = 0;
+      let acertos = 0;
+      let naoRespondidas = 0;
+
+      // pega todos os "names" de questões que existem no HTML
+      const nomesQuestoes = new Set();
+      Object.keys(gabarito).forEach(nome => nomesQuestoes.add(nome));
+
+      nomesQuestoes.forEach(nomeQuestao => {
+        totalQuestoes++;
+        const selecionada = document.querySelector('input[name="' + nomeQuestao + '"]:checked');
+
+        if (!selecionada) {
+          naoRespondidas++;
+          return;
+        }
+
+        const resposta = selecionada.value;
+        if (resposta === gabarito[nomeQuestao]) {
+          acertos++;
+        }
+      });
+
+      const erros = totalQuestoes - acertos - naoRespondidas;
+      const nota = (acertos / totalQuestoes) * 10;
+
+      const resultado = document.getElementById("resultado");
+      resultado.innerHTML = `
+        <strong>Resultado:</strong><br>
+        Questões: ${totalQuestoes}<br>
+        Acertos: ${acertos}<br>
+        Erros: ${erros}<br>
+        Em branco: ${naoRespondidas}<br>
+        Nota aproximada (0 a 10): <strong>${nota.toFixed(1)}</strong>
+      `;
+    }
+
+    function limparRespostas() {
+      const marcados = document.querySelectorAll('input[type="radio"]:checked');
+      marcados.forEach(input => input.checked = false);
+      document.getElementById("resultado").textContent = "";
+    }
+
+    document.getElementById("btnCorrigir").addEventListener("click", corrigirSimulado);
+    document.getElementById("btnLimpar").addEventListener("click", limparRespostas);
+  </script>
+</body>
+</html>
